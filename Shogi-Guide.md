@@ -69,6 +69,8 @@ The dragon king is a promoted rook, which gains the king’s moves on top of a r
 
 The dragon horse is a promoted bishop, which gains the king’s moves on top of a bishop’s. This is the second most valuable piece in the game, excluding the king.
 
+Note: While some beginner chess players sometimes call the knight a horse, you can't make that mistake in shogi because they are two completely different pieces!
+
 
 ### Gold General (Gold)
 
