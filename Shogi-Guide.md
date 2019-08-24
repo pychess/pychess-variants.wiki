@@ -138,8 +138,105 @@ Unlike the dragon king and dragon horse, these do not have special names. The ex
 
 *Repetition* - Similar to the above, repeating the same position (including pieces in hand) results in a draw.
 
+## Notation
+
+There are different notations used, including one in Japanese. We use a form of western notation (Hodges notation) similar to chess.
+
+### Coordinates
+
+One noticeable difference is that the board coordinates are switched from chess. Files are numbered, and ranks are alphabetized. The origin is the bottom left for the white player. However, since most diagrams are oriented for the black player (first player), these will seem to originate from the top right. As an example, the white king is on square 5a.
+
+In the Hoskings notation, only numbers are used. Instead of 5e, someone might say 55 (5th rank, 5th file). This is similar to the Japanese style, which also uses numbers. 
+
+### Pieces
+
+K = king
+
+G = gold general
+
+S = silver general
+
+N = knight
+
+L = lance
+
+R = rook
+
+B = bishop
+
+P = pawn
+
++R or D = dragon king
+
++B = H = dragon horse
+
++S, +N, +L, +P for the other promoted pieces, respectively.
+
+### Symbols
+
+* Drops are either indicated with a \* (Hodges) or ‘ (Hosking). Here we use \*, so a pawn drop on 5e would be P*5e.
+* Moves that end in promotion add a + at the end. A pawn promoting on 1c would be P1c+.
+* If you choose to not promote, instead an = goes at the end.
+* Checks and checkmates are not notated.
+
 ## Where are resources where I can learn Shogi?
 
 [Hidetchi’s YouTube channel](https://www.youtube.com/playlist?list=PL587865CAE59EB84A) is an excellent place for beginner and intermediate players, alike. They are in English and very carefully break down the aspects of the game. Please note that like all other resources, you will need to be familiar with the kanji pieces in order to understand the videos (he also introduces the pieces in the beginner videos).
 
 [81dojo.com](http://www.81dojo.com) is a site where you can play internationally against tougher players. However, it does not support correspondence play at this time.
+
+## Strategy
+
+### Piece Values
+
+There is no standard piece value in shogi unlike chess. However, it's important to keep in mind that values are not worth as much, as losing pieces isn't permanent and position is far more important. That said, there is a basic piece value system, but professional players have also made more specific values; Tanigawa and Satoh's are shown below.
+
+Piece | Basic | Tanigawa | Satoh 
+------------ | ------------- | ------------- | -------------
+P | 1 | 1 | 1
+L | 3 | 5 | 6
+N | 3 | 6 | 6
+S | 5 | 8 | 10
+G | 5 | 9 | 11
+B | 7 | 13 | 17
+R | 8 | 15 | 19
+D | x | 15 | 20
+H | x | 17 | 22
++P | x | 12 | x
++L | x | 10 | x
++N | x | 10 | x
++S | x | 9 | x
+
+### Opening Principles
+
+In general, there are two types of opening styles: *static rook* and *ranging rook*. In *static* rook, the rook does not move. Attacks, therefore, are directed on the right side of the board. In *ranging* rook, the rook moves to the left side (typically 2nd to 5th file), shifting the offense to that side of the board.
+
+This difference matters because opening moves (called *joseki*) are classified as one of these two and can drastically change what kind of game is played. Certain static rook openings are meant for enemy static rook openings, while others are directed against ranging rook players.
+
+### Castles
+
+Castles in shogi are defensive formations that take multiple steps to form. Knowledge of castles is essential because weak king defenses can be quickly exploited with drops in your own territory. It is also important to know each castle’s strengths and weaknesses.
+
+As above, castles depend on static / ranging rook matchup. In static rook openings, kings castle to the left. In ranging rook openings, kings castle to the right. There are many, many castles, many of which are covered in Hidetchi’s videos (see below). Here are three of the most important ones to know:
+
+**Yagura**
+
+![Yagura](https://github.com/gbtami/pychess-variants/blob/master/static/images/ShogiGuide/Yagura.png)
+
+The Yagura castle is one of the most powerful *static rook* castles, used against static rook. A mnemonic that may be useful for remembering the positions of the generals is “S G | G B,” or perhaps remembering that the king is guarded by the gold general, a strong defensive piece. Yagura is strong at its front, but weak on its edge and side.
+
+**Mino Castle**
+
+![Mino Castle](https://github.com/gbtami/pychess-variants/blob/master/static/images/ShogiGuide/Mino.png)
+
+The Mino castle is a classic *ranging rook* castle, used against static rook. The king moves to the rook’s starting spot, the left gold moves up+right, and then the right silver moves up to form a “G G S” V formation. This castle is strong to the left, but weak to the front and edge.
+
+**Anaguma**
+
+![Anaguma](https://github.com/gbtami/pychess-variants/blob/master/static/images/ShogiGuide/Anaguma.png)
+
+Anaguma (AKA “Bear in the hole”) is another *ranging rook* castle, and one of the most impenetrable in the game. However, it takes a long time to form.
+
+**Double Wing Attack**
+
+Not a castle per se, but a *static rook* opening. Both sides advance their rook pawns, leading to an exchange. Part of the joseki is that the silvers must defend the bishop pawns before the enemy pawn reaches its target. Of note, this is AlphaZero’s favorite opening, accounting for more than half of its openings as black.
