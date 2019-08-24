@@ -219,17 +219,59 @@ Castles in shogi are defensive formations that take multiple steps to form. Know
 
 As above, castles depend on static / ranging rook matchup. In static rook openings, kings castle to the left. In ranging rook openings, kings castle to the right. There are many, many castles, many of which are covered in Hidetchi’s videos (see below). Here are three of the most important ones to know:
 
-**Yagura**
+**Yagura (AKA Fortress)**
 
 ![Yagura](https://github.com/gbtami/pychess-variants/blob/master/static/images/ShogiGuide/Yagura.png)
 
 The Yagura castle is one of the most powerful *static rook* castles, used against static rook. A mnemonic that may be useful for remembering the positions of the generals is “S G | G B,” or perhaps remembering that the king is guarded by the gold general, a strong defensive piece. Yagura is strong at its front, but weak on its edge and side.
+
+For development of the Yagura, remember that generals always move diagonally to be most efficient. There are different josekis for developing the castle, but keep in mind that at any point white can attack and that you may have to react in between your developmental moves. The 24-move standard joseki is as follows:
+
+1. ☗P-7f
+2. ☖P-8d
+3. ☗S-6h
+4. ☖P-d3
+5. ☗P-6f
+6. ☖S-6b
+7. ☗P-5f
+8. ☖P-5d
+9. ☗S-4h
+10. ☖S-4b
+11. ☗G-5h
+12. ☖G-3b
+13. ☗G-7h
+14. ☖K-4a
+15. ☗K-6i
+16. ☖P-7d
+17. ☗G-6g
+18. ☖G-5b 
+19. ☗S-7g
+20. ☖S-3c
+21. ☗B-7i
+22. ☖B-3a
+23. ☗P-3f
+24. ☖P-4d
 
 **Mino Castle**
 
 ![Mino Castle](https://github.com/gbtami/pychess-variants/blob/master/static/images/ShogiGuide/Mino.png)
 
 The Mino castle is a classic *ranging rook* castle, used against static rook. The king moves to the rook’s starting spot, the left gold moves up+right, and then the right silver moves up to form a “G G S” V formation. This castle is strong to the left, but weak to the front and edge.
+
+Example development for black for 4th file rook:
+
+* P76
+* B77 (protects the 86/8f square) 
+* P66 (reject bishop exchange if white opens bishop up)
+* R48
+* S78
+* K48 -> K38 -> K28
+* S38 (silver up)
+* G58 (gold up-right)
+* P16 (creates escape route for the king)
+* P46
+
+After this point, you are free to exchange bishops and as many pieces as you want, including rooks to generate an attack.
 
 **Anaguma**
 
