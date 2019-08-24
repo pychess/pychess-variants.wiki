@@ -258,13 +258,13 @@ For development of the Yagura, remember that generals always move diagonally to 
 
 The Mino castle is a classic *ranging rook* castle, used against static rook. The king moves to the rook’s starting spot, the left gold moves up+right, and then the right silver moves up to form a “G G S” V formation. This castle is strong to the left, but weak to the front and edge.
 
-Example development for black for 4th file rook:
+Example opening for black using a 4th file rook:
 
 * P76
 * B77 (protects the 86/8f square) 
 * P66 (reject bishop exchange if white opens bishop up)
-* R48
-* S78
+* R68 (fourth file rook)
+* S78 
 * K48 -> K38 -> K28
 * S38 (silver up)
 * G58 (gold up-right)
