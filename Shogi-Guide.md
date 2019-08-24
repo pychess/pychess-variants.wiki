@@ -168,7 +168,7 @@ P = pawn
 
 +R or D = dragon king
 
-+B = H = dragon horse
++B or H = dragon horse
 
 +S, +N, +L, +P for the other promoted pieces, respectively.
 
