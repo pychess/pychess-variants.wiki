@@ -15,3 +15,5 @@ For more information see [Getting Started](https://docs.transifex.com/getting-st
 You can read about it [here](https://phrase.com/blog/posts/i18n-advantages-babel-python/#Integration_with_Jinja2_templates)
 
 3. On client side PyChess uses [gettext.js](https://github.com/guillaumepotier/gettext.js)
+
+4. Never commit translations to GitHub /lang/xy/LC_MESSAGES/*.po files! We always update translations from Transifex.
