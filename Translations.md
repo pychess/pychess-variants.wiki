@@ -8,6 +8,15 @@ To start translating, you'll need a Transifex account. Go to https://www.transif
 
 For more information see [Getting Started](https://docs.transifex.com/getting-started-1/translators).
 
+## Tips
+Variabilized strings are marked differently in server (.py .html) and client (.js) side code because they use different tools for translation.
+
+Strings coming from .js code may look like ```"%1 game in play"```
+
+Strings coming from .html code may look like ```"%(count)s game"```
+
+You have to preserve the ```"%1 "``` and ```"%(count)s "``` parts unmodified in your translations (including trailing space!)
+
 ## Developers
 1. Never mark variant names translatable!
 
