@@ -13,9 +13,9 @@ Variabilized strings are marked differently in server (.py .html) and client (.j
 
 Strings coming from .js code may look like ```"%1 game in play"```
 
-Strings coming from .html code may look like ```"%(count)s game"```
+Strings coming from .html code may look like ```"1%(count)s game"```
 
-You have to preserve the ```"%1 "``` and ```"%(count)s "``` parts unmodified in your translations (including trailing space!)
+You have to preserve the ```"%1 "``` and ```"1%(count)s "``` parts unmodified in your translations (including trailing space!)
 
 ## Developers
 1. Never mark variant names translatable!
