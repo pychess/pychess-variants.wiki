@@ -15,6 +15,13 @@ Strings coming from .js code may look like ```"%1 game in play"```
 
 Strings coming from .html code may look like ```"1%(count)s game"```
 
+Plural forms need special attention. Example translation of "%1 hour ago" and "%1 hours ago"
+![%1 hour ago](https://raw.githubusercontent.com/gbtami/pychess-variants/master/static/images/plurals2.png)
+![%1 hours ago](https://raw.githubusercontent.com/gbtami/pychess-variants/master/static/images/plurals1.png)
+
+
+
+
 You have to preserve the ```"%1 "``` and ```"1%(count)s "``` parts unmodified in your translations (including trailing space!)
 
 ## Developers
