@@ -36,7 +36,6 @@
   - add main icon to web fonts via https://icomoon.io/app/
 
 External
---------
 
 - https://github.com/gbtami/chessgroundx
   - add to src/premove.ts
