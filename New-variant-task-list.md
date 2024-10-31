@@ -26,6 +26,9 @@
   - add `variant.md` page
 - static/piece
   - add directory for piece theme name
+- static/piece-css
+  - to generate css files with embedded SVG piece images
+    run python3 piece_image_to_css.py css_path (css-path can be directory or file)
 - static/preview.css
   - add background-image for primary icon
 
