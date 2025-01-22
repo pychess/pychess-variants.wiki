@@ -12,12 +12,9 @@
 - client/result.ts
   - add to `case 12` (if it has special win condition)
 
-- server/compress.py
-  - add unique letter to `C2V`
+- server/variants.py
+  - add to ServerVariants (code have to be a unique letter saved to mongodb)
 - server/const.py
-  - add to `VARIANTS`, `VARIANT_ICONS`, `CATEGORIES`
-  - add to `TRANSLATE_VARIANT_NAMES`
-  - add to `variant_display_name` if need-be (multi-word, punctuation)
   - add to `VARIANT_960_TO_PGN` if a 960 variant
 - server/scheduler.py
   - add to `MONTHLY_VARIANTS`
