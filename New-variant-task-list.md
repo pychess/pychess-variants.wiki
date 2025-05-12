@@ -7,8 +7,6 @@
   - add configuration to `VARIANTS` record
   - add to `noPuzzleVariants` (if no puzzles)
   - add to `variantGroups` under category
-- client/document.ts
-  - add to piece family cases
 - client/result.ts
   - add to `case 12` (if it has special win condition)
 
@@ -16,6 +14,7 @@
   - add to ServerVariants (code have to be a unique letter saved to mongodb)
 - server/const.py
   - add to `VARIANT_960_TO_PGN` if a 960 variant
+  - add to `CATEGORIES`
 - server/scheduler.py
   - add to `MONTHLY_VARIANTS`
 
@@ -30,7 +29,7 @@
   - add background-image for primary icon
 
 - templates/base.html
-  - add stylesheet for family
+  - add stylesheet for piece family
 
 - static/fonts
   - add main icon to web fonts via https://icomoon.io/app/
